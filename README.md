@@ -1,5 +1,7 @@
 # AI Troubleshooting Knowledge Assistant
 
+![From symptom to runbook Look up the recorded symptom and return the matching troubleshooting step. symptom: timeout   ·   runbook: Check service latency](assets/project-illustration.jpg)
+
 **Portfolio project #37**  
 **Target roles:** Cloud & Technical Support  
 **Suggested stack:** Python, embeddings
