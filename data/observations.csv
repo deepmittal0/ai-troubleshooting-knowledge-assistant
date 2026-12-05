@@ -1,0 +1,4 @@
+symptom,expected,returned,citation
+gateway timeout,KB-01,KB-01,kb/timeouts.md
+disk full,KB-02,KB-02,kb/storage.md
+no response,KB-01,,

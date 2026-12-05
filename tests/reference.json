@@ -1,0 +1,30 @@
+{
+  "metrics": {
+    "Labelled queries": 3,
+    "Correct first results": 2,
+    "Queries requiring review": 1
+  },
+  "rows": [
+    {
+      "symptom": "disk full",
+      "expected": "KB-02",
+      "returned": "KB-02",
+      "citation": "kb/storage.md",
+      "hit": 1
+    },
+    {
+      "symptom": "gateway timeout",
+      "expected": "KB-01",
+      "returned": "KB-01",
+      "citation": "kb/timeouts.md",
+      "hit": 1
+    },
+    {
+      "symptom": "no response",
+      "expected": "KB-01",
+      "returned": null,
+      "citation": null,
+      "hit": 0
+    }
+  ]
+}

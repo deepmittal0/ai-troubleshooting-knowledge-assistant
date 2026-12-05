@@ -1,0 +1,14 @@
+{
+  "description": "Matches a reported symptom to a troubleshooting runbook and returns a concrete next step.",
+  "topics": [
+    "knowledge-base",
+    "information-retrieval",
+    "technical-support",
+    "evaluation",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "3c6282544c8faa1e12762a63c647333837711245"
+}
